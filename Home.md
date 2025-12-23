@@ -11,6 +11,7 @@ This wiki serves as the central knowledge base for the project. Whether you are 
 - **[[How to Add New Features|Adding-Features]]**: Step-by-step guides for adding new AI providers or creating new Apps.
 
 ### Community & Governance
+- **[[Governance & Rulesets|Governance]]**: Branch protection rules and code ownership.
 - [[Code of Conduct]]
 - [[Contributing]]
 - [[Security]]
